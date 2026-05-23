@@ -1,0 +1,1 @@
+Dentro del codigo se añadio la clase de velocidad, para poder realizar el cambio de coordenadas dentro del cuadro. De manera que cada frame de velocidad se suma a la posicion. Si el cuadrado toca un borde, se invierte el signo de la velocidad en ese eje , haciendo que cambie de dirección.
